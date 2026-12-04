@@ -44,6 +44,25 @@
         font: var(--type-body);
         color: var(--text-secondary);
       }
+      /* Keep the red lily (right of centre) in frame at every width. */
+      .hero .x-hero-img {
+        object-position: 72% 45%;
+      }
+      /* The photo is pale on the left, so a dark scrim sits behind the copy and fades out before the flower. */
+      .x-hero-scrim {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background:
+          radial-gradient(ellipse 70% 90% at 0% 100%, var(--hero-scrim-strong) 0%, var(--hero-scrim-soft) 55%, transparent 80%),
+          linear-gradient(to right, var(--hero-scrim-side) 0%, transparent 50%);
+      }
+      @media (max-width: 899px) {
+        .hero .x-hero-img {
+          object-position: 75% 40%;
+        }
+      }
     </style>
   </head>
   <body>
@@ -51,18 +70,19 @@
       <header class="nav glass" data-auto></header>
       <main class="main">
         <section class="hero">
-          <img class="hero__img" src="banner.jpeg" alt="White spider lilies on a black background" />
+          <img class="hero__img x-hero-img" src="red-lily-banner.jpg" alt="A single red spider lily over a pale field of white flowers" />
+          <div class="x-hero-scrim" aria-hidden="true"></div>
           <div class="hero__copy">
             <p class="hero__eyebrow">[HGB] · CS2 clan</p>
             <h1>Higanbana</h1>
             <p class="hero__sub">Named for the red spider lily: the flower that blooms at the edge of the other side.</p>
           </div>
-          <aside class="callout" aria-label="Next step">
-            <p class="callout__head"><span class="hark-mark" data-size="16"></span> Next step</p>
-            <p class="callout__lead"><strong>Join the club on Leetify.</strong> Club stats and the dashboard live there.</p>
-            <a class="btn" href="https://leetify.com/app/club/aec86916-7f9e-4110-81c0-09127ed379d8/dashboard" target="_blank" rel="noopener">Join on Leetify</a>
-          </aside>
         </section>
+        <aside class="callout" aria-label="Next step">
+          <p class="callout__head"><span class="hark-mark" data-size="16"></span> Next step</p>
+          <p class="callout__lead"><strong>Join the club on Leetify.</strong> Club stats and the dashboard live there.</p>
+          <a class="btn" href="https://leetify.com/app/club/aec86916-7f9e-4110-81c0-09127ed379d8/dashboard" target="_blank" rel="noopener">Join on Leetify</a>
+        </aside>
 
         <section class="section" id="clan" data-nav="Clan">
           <div class="head">
