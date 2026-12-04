@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Higanbana [HGB] · CS2 clan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-leader {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 24px;
+        border-radius: var(--r-l);
+        background: var(--fill-tertiary);
+      }
+      .x-leader__avatar {
+        width: 112px;
+        height: 112px;
+        border-radius: var(--r-m);
+        object-fit: cover;
+        flex: none;
+      }
+      .x-leader__body {
+        flex: 1 1 240px;
+        display: grid;
+        gap: 8px;
+      }
+      .x-leader__body h3 {
+        margin: 0;
+        font: var(--type-title);
+        color: var(--text-primary);
+      }
+      .x-leader__body p {
+        margin: 0;
+        font: var(--type-body);
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="banner.jpeg" alt="White spider lilies on a black background" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">[HGB] · CS2 clan</p>
+            <h1>Higanbana</h1>
+            <p class="hero__sub">Named for the red spider lily: the flower that blooms at the edge of the other side.</p>
+          </div>
+          <aside class="callout" aria-label="Next step">
+            <p class="callout__head"><span class="hark-mark" data-size="16"></span> Next step</p>
+            <p class="callout__lead"><strong>Join the club on Leetify.</strong> Club stats and the dashboard live there.</p>
+            <a class="btn" href="https://leetify.com/app/club/aec86916-7f9e-4110-81c0-09127ed379d8/dashboard" target="_blank" rel="noopener">Join on Leetify</a>
+          </aside>
+        </section>
+
+        <section class="section" id="clan" data-nav="Clan">
+          <div class="head">
+            <h2>Find the clan on Leetify and Steam.</h2>
+          </div>
+          <div class="cards">
+            <div>
+              <h3>Leetify club</h3>
+              <p><span class="chip chip--solid">Live</span></p>
+              <p>Higanbana club stats and dashboard.</p>
+              <p><a class="link" href="https://leetify.com/app/club/aec86916-7f9e-4110-81c0-09127ed379d8/dashboard" target="_blank" rel="noopener">Open on leetify.com</a></p>
+            </div>
+            <div>
+              <h3>Steam group</h3>
+              <p><span class="chip chip--solid">Live</span></p>
+              <p class="quote">no me, but us</p>
+              <p>Just a regular clan.</p>
+              <p><a class="link" href="https://steamcommunity.com/groups/higabana" target="_blank" rel="noopener">Open on steamcommunity.com</a></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="leader" data-nav="Leader">
+          <div class="head">
+            <h2>Led by w8eyzzz, who founded the clan.</h2>
+          </div>
+          <div class="x-leader">
+            <img class="x-leader__avatar" src="https://avatars.fastly.steamstatic.com/058bba94a324c5efe228c18d046b91f984b1c3d9_full.jpg" alt="w8eyzzz's Steam avatar" />
+            <div class="x-leader__body">
+              <h3>w8eyzzz</h3>
+              <p>Founder <span class="pill">82 h of CS2</span></p>
+              <div class="links">
+                <a class="btn" href="https://steamcommunity.com/id/w8eyzjustlikeways/" target="_blank" rel="noopener">Steam profile</a>
+                <a class="btn" href="https://leetify.com/@w8eyzzz" target="_blank" rel="noopener">Leetify profile</a>
+              </div>
+            </div>
+          </div>
+          <p class="fineprint">Hours on record per Steam, Dec 2026.</p>
+        </section>
+
+        <section class="section" id="links" data-nav="Links">
+          <div class="head">
+            <h2>Everything in one place.</h2>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://leetify.com/app/club/aec86916-7f9e-4110-81c0-09127ed379d8/dashboard" target="_blank" rel="noopener">Leetify club</a>
+            <a class="btn" href="https://steamcommunity.com/groups/higabana" target="_blank" rel="noopener">Steam group</a>
+            <a class="btn" href="https://steamcommunity.com/id/w8eyzjustlikeways/" target="_blank" rel="noopener">w8eyzzz on Steam</a>
+            <a class="btn" href="https://leetify.com/@w8eyzzz" target="_blank" rel="noopener">w8eyzzz on Leetify</a>
+            <a class="btn" href="https://nexus-ygk.github.io/w8eyzzz-portfolio/" target="_blank" rel="noopener">w8eyzzz portfolio</a>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>© 2026 Higanbana [HGB]</p>
+        <nav aria-label="Back to sections" data-auto></nav>
+        <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"
+          ><span class="hark-mark"></span><span>built by hark</span></a
+        >
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+  </body>
+</html>
